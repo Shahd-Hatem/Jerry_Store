@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:id="@+id/frozen_tom_background"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/round_white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/frozen_tom_image"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:contentDescription="@string/frozen_tom"
+        android:src="@drawable/tom5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/frozen_tom_name"
+        style="@style/TextSemibold.size18"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/frozen_tom"
+        android:textColor="@color/black_1e"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/frozen_tom_background"
+        app:layout_constraintTop_toBottomOf="@+id/frozen_tom_image" />
+
+    <TextView
+        android:id="@+id/frozen_tom_description"
+        style="@style/TextRegular.size12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:lines="3"
+        android:paddingHorizontal="8dp"
+        android:text="@string/he_was_chasing_jerry_he_froze_after_the_first_look"
+        android:textColor="@color/gray_99"
+        app:layout_constraintEnd_toEndOf="@+id/frozen_tom_name"
+        app:layout_constraintStart_toStartOf="@+id/frozen_tom_name"
+        app:layout_constraintTop_toBottomOf="@+id/frozen_tom_name" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/frozen_tom_description">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/price_button_background"
+            android:gravity="center"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:contentDescription="@string/money"
+                android:src="@drawable/money_bag"
+                app:tint="@color/blue_8a" />
+
+            <TextView
+                android:id="@+id/frozen_tom_price"
+                style="@style/TextMedium.size12"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/_10_cheeses"
+                android:textColor="@color/blue_8a" />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/outlined_blue"
+            android:contentDescription="@string/cart"
+            android:padding="7dp"
+            android:src="@drawable/add_shopping_cart" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
